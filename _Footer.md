@@ -1,1 +1,1 @@
-something
+[몽고DB 가이드](https://github.com/JxxHxxx/xuni-cafe-api-server/wiki/mongodb-guide)
